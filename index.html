@@ -1,0 +1,146 @@
+Here’s **ONLY CODE**.
+VS Code-la `index.html` create panni **paste → save → run** 👇
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Blocksphere | Mailam Engineering College</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+    body{background:#0b0f1a;color:#fff}
+    a{text-decoration:none;color:inherit}
+
+    nav{
+      position:fixed;top:0;width:100%;
+      background:#0b0f1acc;backdrop-filter:blur(10px);
+      display:flex;justify-content:space-between;align-items:center;
+      padding:15px 8%;z-index:1000
+    }
+    nav span{color:#00ffd5}
+    nav ul{display:flex;gap:25px}
+    nav ul li{list-style:none}
+
+    header{
+      min-height:100vh;
+      display:flex;align-items:center;justify-content:center;
+      text-align:center;
+      background:linear-gradient(135deg,#0b0f1a,#141a2e)
+    }
+    .hero h1{font-size:3.2rem}
+    .hero span{color:#00ffd5}
+    .hero p{margin:15px 0;opacity:.8}
+    .btn{
+      display:inline-block;margin-top:20px;
+      padding:12px 30px;background:#00ffd5;
+      color:#000;border-radius:30px;font-weight:600
+    }
+
+    section{padding:100px 8%}
+    .title{text-align:center;margin-bottom:50px}
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+      gap:25px
+    }
+    .card{
+      background:#141a2e;padding:30px;
+      border-radius:20px;text-align:center;
+      transition:.3s
+    }
+    .card:hover{
+      transform:translateY(-10px);
+      box-shadow:0 0 25px #00ffd540
+    }
+
+    form{max-width:400px;margin:auto;display:grid;gap:15px}
+    input,button{padding:12px;border:none;border-radius:10px}
+    input{background:#1c2340;color:#fff}
+    button{background:#00ffd5;font-weight:600;cursor:pointer}
+
+    footer{text-align:center;padding:30px;background:#050812;opacity:.7}
+
+    @media(max-width:600px){
+      .hero h1{font-size:2.3rem}
+      nav ul{display:none}
+    }
+  </style>
+</head>
+
+<body>
+
+<nav>
+  <h2>Block<span>sphere</span></h2>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#events">Events</a></li>
+    <li><a href="#register">Register</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<header>
+  <div class="hero">
+    <h1>BLOCK<span>SPHERE</span></h1>
+    <p>National Level Technical Symposium<br>Mailam Engineering College</p>
+    <p><b>Date:</b> February 11</p>
+    <a href="#register" class="btn">Register Now</a>
+  </div>
+</header>
+
+<section id="about">
+  <div class="title">
+    <h2>About Blocksphere</h2>
+    <p>Explore Blockchain, Web3 and Emerging Technologies.</p>
+  </div>
+</section>
+
+<section id="events">
+  <div class="title"><h2>Events</h2></div>
+  <div class="cards">
+    <div class="card">Paper Presentation</div>
+    <div class="card">Hackathon</div>
+    <div class="card">Crypto Quiz</div>
+    <div class="card">Workshop</div>
+  </div>
+</section>
+
+<section id="register">
+  <div class="title"><h2>Register</h2></div>
+  <form onsubmit="handleSubmit(event)">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Email" required>
+    <input type="text" placeholder="College Name" required>
+    <button type="submit">Submit</button>
+  </form>
+</section>
+
+<section id="contact">
+  <div class="title"><h2>Contact</h2></div>
+  <div class="cards">
+    <div class="card">Deepana G</div>
+    <div class="card">Mailam Engineering College</div>
+    <div class="card">blocksphere@college.com</div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Mailam Engineering College | Blocksphere</p>
+</footer>
+
+<script>
+  function handleSubmit(e){
+    e.preventDefault();
+    alert("Registration Successful!");
+  }
+</script>
+
+</body>
+</html>
+```
+
